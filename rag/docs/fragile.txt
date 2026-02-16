@@ -1,0 +1,17 @@
+FRAGILE ITEM HANDLING GUIDELINES
+=================================
+
+Section 1: Identification of Fragile Items
+Fragile items in the warehouse include glass containers, glass bottles, ceramic products, mirrors, laboratory glassware, and crystal items. These items are highly susceptible to breakage from impact, vibration, or improper stacking. Always check labels for "FRAGILE" or "HANDLE WITH CARE" markings before moving any item.
+
+Section 2: Picking and Gripping Fragile Items
+When a robot picks up a fragile item, the gripper pressure must be set to LOW mode (under 2 Newtons). Use soft-padded grippers or suction cup grippers instead of hard clamp grippers. The robot arm speed should be reduced to 30% of normal operating speed. Sudden acceleration or deceleration must be avoided to prevent shattering.
+
+Section 3: Transporting Fragile Items
+Transport fragile items one at a time whenever possible. If batching, maintain at least 5 cm gap between items. Use padded trays or foam inserts during transport. The robot should follow the smoothest path available, avoiding turns sharper than 45 degrees. Maximum transport speed for fragile items is 0.5 meters per second.
+
+Section 4: Storing Fragile Items
+Place fragile items on lower shelves to minimize fall damage. Never stack fragile items more than 2 layers high. Use anti-vibration shelf pads. Ensure storage area temperature is stable, as thermal shock can cause glass to crack. Keep fragile items away from heavy item zones to prevent accidental collisions.
+
+Section 5: Emergency Procedures for Broken Fragile Items
+If a fragile item breaks, immediately stop all robot operations in the zone. Activate cleanup protocol. Use a vacuum system to collect glass fragments — never use bare robotic grippers. Log the incident in the warehouse management system with item ID, time, and cause of breakage.

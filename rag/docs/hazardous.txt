@@ -1,0 +1,17 @@
+HAZARDOUS MATERIAL HANDLING GUIDELINES
+========================================
+
+Section 1: Identification of Hazardous Items
+Hazardous items include chemical waste, batteries, electronic waste (e-waste), paint cans, solvents, cleaning agents, medical waste, and unidentified trash. Any item that is leaking, emitting odor, or shows damage to its container should be treated as hazardous until verified. Look for hazard symbols: skull and crossbones, flame, exclamation mark, or biohazard symbol.
+
+Section 2: Safety Precautions Before Handling
+Before handling hazardous items, the robot must activate its sealed containment mode. All ventilation systems in the zone must be set to exhaust mode. A safety perimeter of 2 meters must be established around the handling area. No other robots or personnel should enter this perimeter during handling. The robot sensors must check for leaks or spills before gripping.
+
+Section 3: Gripping and Moving Hazardous Items
+Use chemical-resistant grippers made of nitrile or PTFE-coated materials. Gripper pressure must be carefully calibrated — tight enough to hold securely but not so tight as to rupture the container. Move at maximum 0.2 meters per second. Keep the item upright at all times unless the label specifically allows tilting. Use the designated hazardous material transport path (marked with yellow floor lines).
+
+Section 4: Storage of Hazardous Items
+Store hazardous items in the designated hazardous materials zone (Zone H). This zone has chemical-resistant flooring, spill containment barriers, and enhanced ventilation. Separate incompatible chemicals — acids away from bases, flammables away from oxidizers. Maximum storage duration is 30 days before mandatory disposal. Temperature must be maintained between 15°C and 25°C.
+
+Section 5: Spill and Leak Emergency Protocol
+If a hazardous item leaks or spills, immediately halt all operations in the zone. Activate the emergency spill containment system. Deploy absorbent pads via the automated dispensing system. Notify the warehouse safety officer through the alert system. Log the incident with item type, quantity spilled, time, and location. The zone must be decontaminated before resuming operations.

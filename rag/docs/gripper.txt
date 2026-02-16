@@ -1,0 +1,22 @@
+ROBOT GRIPPER SPECIFICATIONS AND LIMITS
+=========================================
+
+Section 1: Gripper Types Available
+The warehouse robot fleet uses three types of grippers:
+1. Soft-Pad Gripper: For fragile items. Uses silicone pads with pressure sensors. Maximum grip force: 3 Newtons. Best for glass, ceramics, and delicate electronics.
+2. Standard Clamp Gripper: For medium-weight items. Uses rubber-coated steel clamps. Maximum grip force: 15 Newtons. Suitable for cardboard boxes and plastic containers.
+3. Heavy-Duty Gripper: For heavy items. Uses hardened steel jaws with anti-slip coating. Maximum grip force: 50 Newtons. Designed for metal parts and bulk items.
+
+Section 2: Gripper Force Limits by Item Category
+- Fragile items: Maximum 2 Newtons. Use soft-pad gripper only. Pressure sensors must be active.
+- Heavy items: 10 to 40 Newtons depending on weight. Use standard or heavy-duty gripper. Torque monitoring must be active.
+- Hazardous items: Maximum 5 Newtons with chemical-resistant gripper tips. Sealed gripper mode must be engaged. No sparking materials in gripper assembly.
+
+Section 3: Gripper Maintenance
+Soft-pad gripper pads must be replaced every 500 operations or when surface wear exceeds 1 mm. Clamp grippers must be lubricated weekly with food-grade lubricant. Heavy-duty gripper jaws must be inspected for cracks daily. All grippers must pass a grip-and-hold test: pick up a standard test weight, hold for 10 seconds, and verify no slippage.
+
+Section 4: Gripper Automatic Selection
+The robot's control system automatically selects the appropriate gripper based on the item classification. When the ML model classifies an item as "fragile," the soft-pad gripper is selected. For "heavy" classifications, the system checks the estimated weight and selects standard or heavy-duty accordingly. For "hazardous" items, the chemical-resistant sealed gripper is always used regardless of weight.
+
+Section 5: Gripper Error Handling
+If the gripper fails to achieve a secure hold after 3 attempts, the item is flagged for manual handling. Gripper overcurrent protection activates if force exceeds 120% of the rated maximum. If a gripper sensor malfunction is detected, the robot must stop and switch to backup gripper. All gripper errors are logged with timestamp, item ID, and error code for maintenance analysis.

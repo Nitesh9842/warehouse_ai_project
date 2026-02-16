@@ -1,0 +1,17 @@
+HEAVY ITEM HANDLING GUIDELINES
+================================
+
+Section 1: Identification of Heavy Items
+Heavy items in the warehouse include metal components, steel parts, engine blocks, metal tools, cardboard boxes filled with dense materials, bulk packaging, and stacked cardboard containers. Items weighing over 5 kg are classified as heavy. Always verify the weight rating on the label before attempting to move any item.
+
+Section 2: Gripping and Lifting Heavy Items
+Use high-torque grippers rated for the item weight. The gripper must engage at least 70% of the item surface area for secure holding. For items over 10 kg, use dual-arm robotic lifting to distribute the load evenly. The lift speed should be slow and steady — maximum 0.3 meters per second vertical lift speed. Always lift from the center of gravity. If the item is irregularly shaped, calculate the center of gravity first using the onboard sensors.
+
+Section 3: Transporting Heavy Items
+Heavy items must be transported on the lower level of the robot platform to maintain a low center of gravity. Maximum transport speed is 0.4 meters per second. Avoid sudden stops — use gradual deceleration over at least 1 meter. The robot must use the main corridor paths (wider aisles) when carrying heavy items. Never transport heavy items over elevated walkways or ramps steeper than 10 degrees.
+
+Section 4: Stacking and Storing Heavy Items
+Store heavy items on reinforced shelves rated for the appropriate weight. Place the heaviest items on the bottom shelf. Maximum stacking height for heavy items is 3 layers, and only if each layer uses a separating pallet. Ensure the shelf is anchored to the floor to prevent tipping. Leave at least 10 cm clearance on each side for forklift access.
+
+Section 5: Cardboard Heavy Items
+Cardboard containers classified as heavy often contain multiple items inside. Check for "THIS SIDE UP" arrows. Do not tilt cardboard heavy items more than 15 degrees during transport. If the cardboard is wet or damaged, reduce gripper pressure and support from the bottom to prevent collapse.

@@ -1,0 +1,23 @@
+WAREHOUSE SAFETY RULES AND PROCEDURES
+========================================
+
+Section 1: General Safety Rules
+All warehouse robots must operate within their designated zones. Maximum robot speed in any area is 1.0 meter per second. Speed must be reduced to 0.3 meters per second when humans are detected within 5 meters. Emergency stop buttons are located at every aisle intersection. All robots must perform a self-diagnostic check at the start of each shift. Robots with any fault codes must be taken offline immediately.
+
+Section 2: Zone Designations
+The warehouse is divided into zones:
+- Zone A: General storage (standard items)
+- Zone B: Fragile items (reduced speed zone)
+- Zone C: Heavy items (reinforced shelving zone)
+- Zone H: Hazardous materials (restricted access zone)
+- Zone D: Dispatch and loading dock
+Each zone has specific speed limits, gripper settings, and safety protocols. Robots must reconfigure their settings when transitioning between zones.
+
+Section 3: Human-Robot Interaction Safety
+When a human is detected in the workspace, robots must slow to 50% speed. If a human is within 2 meters, the robot must stop until the human moves away. Robots must use visual signals (flashing lights) and audio alerts (beeping) when moving with loads. Voice communication system must announce the item type being carried. No robot should approach a human from behind without an audible warning.
+
+Section 4: Fire Safety
+Warehouse must have fire extinguishers every 15 meters. Smoke detectors are installed at ceiling level in every aisle. If smoke is detected, all robots must move to their designated parking positions and power down non-essential systems. The automated sprinkler system activates at 68°C. Chemical fire zones (Zone H) use foam-based suppression instead of water.
+
+Section 5: Daily Maintenance and Inspection
+At the start of each shift: verify gripper calibration, check battery levels (minimum 30% charge), inspect wheels and tracks for debris, and test emergency stop function. Weekly: full sensor calibration, gripper pad replacement check, motor torque verification. Monthly: complete system diagnostic and software update check.
